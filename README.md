@@ -1,3 +1,4 @@
+
 # mlhrsm-01-data-parity — Data liberation and baseline parity (paper §VI-A, Tables I–II)
 
 Frees the Peng et al. soil-moisture benchmark from `all.rda` / `rgdal` and checks that a plain-Python RF-40 behaves like the R baseline.
